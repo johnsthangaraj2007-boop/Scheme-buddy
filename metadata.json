@@ -1,0 +1,7 @@
+{
+  "name": "Scheme Buddy - Rural Welfare Assistant",
+  "description": "Voice-enabled, high-contrast multilingual welfare scheme discovery and step-by-step application assistant for rural India.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
